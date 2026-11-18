@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1>Speedy</h1>
 
-<!--
-**justspeedy/justspeedy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+Into IT, cybersecurity, AI and marketing.<br>
+Offline: chess and the gym.
+</p>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Certificates
+
+| Course | Issuer | Date | |
+| :-- | :-- | :-- | :-- |
+| Introduction to Claude Cowork | Anthropic Claude Academy | Nov 2026 | [Verify](https://academy.claude.com/verify/ef14adcb5d59d4496e362af8b37e003b) |
+| Claude Code 101 | Anthropic Claude Academy | Nov 2026 | [Verify](https://academy.claude.com/verify/828c6fc67608f3a75ab9976901dced58) |
+| Claude Code in Action | Anthropic Claude Academy | Nov 2026 | [Verify](https://academy.claude.com/verify/a287fff194971d6486fb2cee4f055e57) |
+| AI Search Operating System | Semrush Academy | Nov 2026 | |
+| Inbound Marketing | HubSpot Academy | Nov 2026 | |
+
+<br>
+
+### Projects
+
+Coming soon.
