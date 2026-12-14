@@ -1,48 +1,36 @@
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=170&section=header&text=Speedy&fontColor=e3b341&fontSize=72&fontAlign=18&fontAlignY=52" width="100%" alt="Speedy" />
+# Hello World! I'm Speedy ![](https://komarev.com/ghpvc/?username=justspeedy)
 
-<a href="https://github.com/justspeedy">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1400&color=E3B341&vCenter=true&width=460&height=40&lines=IT+and+cybersecurity;AI+and+marketing;Offline%3A+chess+and+the+gym" alt="IT and cybersecurity. AI and marketing. Offline: chess and the gym." />
-</a>
+## Current position and life
 
-<br>
+I build websites and desktop apps. My main interests are AI, IT, cybersecurity and marketing, and when I'm away from the computer I play chess or go to the gym.
 
-### Stack
+## Currently learning
 
-I build with AI: Claude, Cursor, Grok Bot and OpenBot.
+- AI tools and AI-assisted building, mostly with Claude, Claude Code and Cursor
+- Cybersecurity, especially privacy and defending myself, from free online courses and YouTube
+- Marketing and websites, where my dad teaches me and AI helps with the work
+- Linux, the command line and debugging
 
-<br>
+Certificates so far:
 
-### Certificates
+| Course | Issuer |
+| :-- | :-- |
+| Introduction to Claude Cowork | Anthropic Claude Academy |
+| Claude Code 101 | Anthropic Claude Academy |
+| Claude Code in Action | Anthropic Claude Academy |
+| AI Fluency: Framework and Foundations | Anthropic Claude Academy |
+| AI Search Operating System | Semrush Academy |
+| Inbound Marketing | HubSpot Academy |
+| AEO Fundamentals | HubSpot Academy |
+| Digital Marketing | HubSpot Academy |
+| Ahrefs Certification | Ahrefs Academy |
 
-| Course | Issuer | Date | |
-| :-- | :-- | :-- | :-- |
-| Introduction to Claude Cowork | Anthropic Claude Academy | Nov 2026 | [Verify](https://academy.claude.com/verify/ef14adcb5d59d4496e362af8b37e003b) |
-| Claude Code 101 | Anthropic Claude Academy | Nov 2026 | [Verify](https://academy.claude.com/verify/828c6fc67608f3a75ab9976901dced58) |
-| Claude Code in Action | Anthropic Claude Academy | Nov 2026 | [Verify](https://academy.claude.com/verify/a287fff194971d6486fb2cee4f055e57) |
-| AI Search Operating System | Semrush Academy | Nov 2026 | |
-| Inbound Marketing | HubSpot Academy | Nov 2026 | |
+## Tech stack
 
-<br>
+![Claude Code](https://img.shields.io/badge/Claude_Code-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white) ![Cursor](https://img.shields.io/badge/cursor-%23000000.svg?style=for-the-badge&logo=cursor&logoColor=white) ![Grok Bot](https://img.shields.io/badge/Grok_Bot-%23000000.svg?style=for-the-badge&logo=x&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Playwright](https://img.shields.io/badge/playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white) ![Lighthouse](https://img.shields.io/badge/lighthouse-%23F44B21.svg?style=for-the-badge&logo=lighthouse&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020.svg?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 
-### Projects
-
-Coming soon.
-
-<br>
-
-### GitHub
-
-<table>
-  <tr>
-    <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=justspeedy&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e3b341&icon_color=e3b341&text_color=c9d1d9&hide_rank=true" height="165" alt="GitHub stats for justspeedy" />
-    </td>
-    <td valign="top">
-      <img src="https://streak-stats.demolab.com?user=justspeedy&hide_border=true&background=0D1117&ring=E3B341&fire=E3B341&currStreakLabel=E3B341&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=30363D" height="165" alt="GitHub streak for justspeedy" />
-    </td>
-  </tr>
-</table>
-
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:161b22,100:0d1117&height=6&section=footer" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/justspeedy/justspeedy/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/justspeedy/justspeedy/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/justspeedy/justspeedy/output/github-snake.svg" />
+</picture>
