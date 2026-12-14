@@ -1,4 +1,4 @@
-# Hello World! I'm Speedy ![](https://komarev.com/ghpvc/?username=justspeedy)
+# Hello World! I'm Speedy !
 
 ## Current position and life
 
