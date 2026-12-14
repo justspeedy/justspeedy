@@ -6,10 +6,10 @@ I build websites and desktop apps. My main interests are AI, IT, cybersecurity a
 
 ## Currently learning
 
-- AI tools and AI-assisted building, mostly with Claude, Claude Code and Cursor
-- Cybersecurity, especially privacy and defending myself, from free online courses and YouTube
-- Marketing and websites, where my dad teaches me and AI helps with the work
-- Linux, the command line and debugging
+- AI tools and AI-assisted building
+- Cybersecurity, especially privacy and defending myself
+- Marketing and websites
+- Linux
 
 Certificates so far:
 
