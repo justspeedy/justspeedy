@@ -2,7 +2,7 @@
 
 ## Current position and life
 
-I build websites and desktop apps. My main interests are AI, IT, cybersecurity and marketing, and when I'm away from the computer I play chess or go to the gym.
+I am a German student who builds websites and desktop apps. My main interests are AI, IT, cybersecurity and marketing, and when I'm away from the computer I play chess or go to the gym.
 
 ## Currently learning
 
